@@ -595,15 +595,6 @@ body {
           </svg>
           번호 복사
         </button>
-        <a class="btn btn-wide btn-save" id="saveVcardBtn" href="kwon-byeongin.vcf" type="text/vcard">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-            <circle cx="8.5" cy="7" r="4"/>
-            <line x1="20" y1="8" x2="20" y2="14"/>
-            <line x1="23" y1="11" x2="17" y2="11"/>
-          </svg>
-          휴대폰에 연락처 저장하기
-        </a>
       </div>
     </div>
 
@@ -718,22 +709,6 @@ body {
     }, 1800);
   }
 
-  // Build vCard (.vcf) data URL for one-tap contact saving
-  var vcard = [
-    "BEGIN:VCARD",
-    "VERSION:3.0",
-    "N:권;병인;;;",
-    "FN:권병인 (현대자동차 안산단원대리점)",
-    "ORG:현대자동차 안산단원대리점",
-    "TITLE:카마스터 과장",
-    "TEL;TYPE=CELL,VOICE:010-3916-6287",
-    "TEL;TYPE=WORK,VOICE:031-493-8989",
-    "ADR;TYPE=WORK:;;경기도 안산시 단원구 중앙대로 415 109~111호;안산시;경기도;;KR",
-    "URL:https://blog.naver.com/hyundai_byeongin",
-    "NOTE:오픈카톡 https://open.kakao.com/o/s0VUtxWi / 인스타 @hyundai_byeongin / 유튜브 현대자동차권병인",
-    "END:VCARD"
-  ].join("\r\n");
-
   var copyPhoneBtn = document.getElementById("copyPhoneBtn");
   if (copyPhoneBtn) {
     copyPhoneBtn.addEventListener("click", function () {
@@ -749,11 +724,6 @@ body {
       }
     });
   }
-
-  var saveBtn = document.getElementById("saveVcardBtn");
-  saveBtn.addEventListener("click", function () {
-    showToast("연락처 추가 화면을 열어요");
-  });
 })();
 </script>
 </body>
