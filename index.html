@@ -595,7 +595,7 @@ body {
           </svg>
           번호 복사
         </button>
-        <a class="btn btn-wide btn-save" id="saveVcardBtn" download="권병인_현대자동차.vcf" href="#">
+        <a class="btn btn-wide btn-save" id="saveVcardBtn" href="kwon-byeongin.vcf" type="text/vcard">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
             <circle cx="8.5" cy="7" r="4"/>
@@ -750,11 +750,9 @@ body {
     });
   }
 
-  var vcardUrl = "data:text/vcard;charset=utf-8," + encodeURIComponent(vcard);
   var saveBtn = document.getElementById("saveVcardBtn");
-  saveBtn.setAttribute("href", vcardUrl);
   saveBtn.addEventListener("click", function () {
-    showToast("연락처 파일을 열어요");
+    showToast("연락처 추가 화면을 열어요");
   });
 })();
 </script>
